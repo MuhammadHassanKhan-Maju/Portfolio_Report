@@ -1,126 +1,190 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Hassan Khan | Portfolio</title>
 
     <style>
+        /* Modern & Clean Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
-            background-color: #f0f8ff;
-            font-family: Arial;
+            background-color: #f4f7f6;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
         }
 
-        .bottom-section {
-            padding: 20px;
-            margin: 20px auto;
+        /* Main Container to center content */
+        .container {
             max-width: 800px;
+            margin: 0 auto;
         }
 
+        /* Header / Profile Section */
+        .profile-header {
+            text-align: center;
+            background: white;
+            padding: 40px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+        }
+
+        .profile-header h1 {
+            color: #2c3e50;
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+        }
+
+        .profile-header h2 {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-top: 10px;
+        }
+
+        .profile-pic {
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #3498db;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-pic:hover {
+            transform: scale(1.05);
+        }
+
+        /* Content Card Styling */
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        /* Lists styling */
+        ul {
+            list-style-type: none;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* Navigation Links styled as sleek buttons */
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #3498db;
+            background: #e8f4fd;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            background: #3498db;
+            color: white;
+        }
+
+        /* Video Container */
         .video-container {
-            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-top: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
         }
 
         .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
             width: 100%;
-            height: 315px;
-        }
-
-        .box {
-            background: white;
-            padding: 15px;
-            margin-bottom: 15px;
-            border-radius: 5px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            height: 100%;
+            border: 0;
         }
     </style>
-
 </head>
 
 <body>
 
-    <center>
+    <div class="container">
 
-        <h1>My Portfolio</h1>
+        <header class="profile-header">
+            <img src="images/mypic.webp" alt="Muhammad Hassan Khan" width="180" height="180" class="profile-pic">
+            <h1>Muhammad Hassan Khan</h1>
+            <h2>Computer Science Student & Web Developer</h2>
+        </header>
 
-        <img src="images/mypic.webp" alt="My Picture" width="200" height="200">
-
-        <h2>Muhammad Hassan Khan</h2>
-
-    </center>
-
-    <hr>
-
-    <h2>About Me</h2>
-
-    <p>
-        Hello! My name is <b>Muhammad Hassan Khan</b>.
-        I am a passionate coder and a Computer Science student.
-        I enjoy learning programming languages and creating websites.
-        I am interested in web development, problem solving, and learning new technologies.
-        My goal is to become a successful software developer in the future.
-    </p>
-
-    <h2>Contact Information</h2>
-
-    <ul>
-        <li><b>Email:</b> 09hassankhann@gmail.com</li>
-        <li><b>Phone:</b> +92 3328064275</li>
-    </ul>
-
-    <h2>Navigation</h2>
-
-    <ul>
-        <li><a href="education.html">Education</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact Me</a></li>
-    </ul>
-
-    <hr>
-
-    <div class="bottom-section">
-
-        <h2>Featured Video</h2>
-
-        <!-- WORKING YOUTUBE EMBED -->
-        <div class="video-container">
-
-            <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/VIDEO_ID?autoplay=1&mute=1"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-    </iframe>
-
-        </div>
-
-        <div class="box">
-            <h3>My Latest Project</h3>
+        <section class="card">
+            <h2>About Me</h2>
             <p>
-                This project is about building a simple website using HTML and CSS.
-                I learned how to structure pages and design layouts.
+                Hello! My name is <b>Muhammad Hassan Khan</b>. I am a passionate coder and a Computer Science student. 
+                I enjoy learning programming languages and creating websites. I am interested in web development, 
+                problem solving, and learning new technologies. My goal is to become a successful software developer in the future.
             </p>
-        </div>
+        </section>
 
-        <div class="box">
-            <h3>Skills</h3>
-            <p>HTML, CSS, C#, Python, Problem Solving</p>
-        </div>
+        <section class="card">
+            <h2>Contact Information</h2>
+            <ul>
+                <li><b>Email:</b> 09hassankhann@gmail.com</li>
+                <li><b>Phone:</b> +92 3328064275</li>
+            </ul>
+        </section>
 
-        <div class="box">
-            <h3>Achievements</h3>
-            <p>Built small projects, learning Unity game development, improving coding skills daily.</p>
-        </div>
+        <nav class="card">
+            <h2>Navigation</h2>
+            <div class="nav-links">
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="hobbies.html">Hobbies</a>
+                <a href="project.html">Projects</a>
+                <a href="contact.html">Contact Me</a>
+            </div>
+        </nav>
+
+        <section class="card">
+            <h2>Featured Video</h2>
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/VIDEO_ID?autoplay=1&mute=1"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
 
     </div>
-
-    <hr>
-
-    <center>
-        <p>Copyright © 2026 My Portfolio</p>
-    </center>
 
 </body>
 </html>

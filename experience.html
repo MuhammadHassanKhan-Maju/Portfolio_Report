@@ -1,64 +1,171 @@
-<!-- =========================
-File: experience.html
-========================= -->
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Experience</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | Muhammad Hassan Khan</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .page-header {
+            text-align: center;
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+        }
+
+        .page-header h1 {
+            color: #2c3e50;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .exp-image {
+            border-radius: 8px;
+            max-width: 100%;
+            height: auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #27ae60; /* Used green to match theme */
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        th {
+            background-color: #eafaf1;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #fcfcfc;
+        }
+
+        .back-nav {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .back-btn {
+            text-decoration: none;
+            color: #27ae60;
+            background: #eafaf1;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .back-btn:hover {
+            background: #27ae60;
+            color: white;
+            transform: translateY(-2px);
+        }
+    </style>
 </head>
 
-<body bgcolor="#f5fffa">
+<body>
 
-    <center>
-        <h1>Experience</h1>
+    <div class="container">
 
-        <img src="images/experience.jpg" alt="Experience Image" width="300">
-    </center>
+        <header class="page-header">
+            <h1>Experience</h1>
+            <img src="images/experience.jpg" alt="Experience Image" class="exp-image" width="300">
+        </header>
 
-    <hr>
+        <section class="card">
+            <h2>My Experience & Skills</h2>
+            <p>
+                I am a beginner developer and currently building my skills. 
+                I enjoy learning programming and game development.
+            </p>
 
-    <h2>My Experience & Skills</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Field</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>Game Development</b></td>
+                            <td>Small game development using Unity</td>
+                        </tr>
+                        <tr>
+                            <td><b>Programming</b></td>
+                            <td>Basic knowledge of C# and HTML</td>
+                        </tr>
+                        <tr>
+                            <td><b>Software Development</b></td>
+                            <td>Learning software development concepts</td>
+                        </tr>
+                        <tr>
+                            <td><b>Unity Skills</b></td>
+                            <td>Unity Game Development</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-    <p>
-        I am a beginner developer and currently building my skills.
-        I enjoy learning programming and game development.
-    </p>
+        <div class="back-nav">
+            <a href="index.html" class="back-btn">← Back to Home</a>
+        </div>
 
-    <table border="1" cellpadding="10" align="center">
-
-        <tr bgcolor="lightgreen">
-            <th>Field</th>
-            <th>Details</th>
-        </tr>
-
-        <tr>
-            <td>Game Development</td>
-            <td>Small game development using Unity</td>
-        </tr>
-
-        <tr>
-            <td>Programming</td>
-            <td>Basic knowledge of C# and HTML</td>
-        </tr>
-
-        <tr>
-            <td>Software Development</td>
-            <td>Learning software development concepts</td>
-        </tr>
-
-        <tr>
-            <td>Unity Skills</td>
-            <td>Unity Game Development</td>
-        </tr>
-
-    </table>
-
-    <br><br>
-
-    <center>
-        <a href="index.html">Back to Home</a>
-    </center>
+    </div>
 
 </body>
 </html>

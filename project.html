@@ -1,141 +1,207 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Projects</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Muhammad Hassan Khan</title>
 
     <style>
-        body {
-            font-family: Arial;
-            background-color: #f0fff0;
+        /* Modern & Clean Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
         }
 
-        .box {
-            width: 80%;
-            margin: auto;
+        body {
+            background-color: #f4f7f6;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* Main Container to center content */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Header / Title Section */
+        .page-header {
+            text-align: center;
+            background: white;
+            padding: 35px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+        }
+
+        .page-header h1 {
+            color: #2c3e50;
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+        }
+
+        .page-header p {
+            color: #555;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* Content Card Styling */
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .card h2, .card h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .card h2 { font-size: 1.5rem; }
+        .card h3 { font-size: 1.3rem; }
+
+        /* Modernized Responsive Table Layout */
+        .table-container {
+            overflow-x: auto;
+            margin-top: 15px;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            background: white;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #e2e8f0;
         }
 
         th {
-            background-color: #4CAF50;
-            color: white;
-            padding: 12px;
+            background-color: #e8f4fd;
+            color: #2c3e50;
+            font-weight: bold;
         }
 
+        /* Left-align table content naturally for a text-heavy description table */
         td {
-            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        tr:hover {
+            background-color: #fcfcfc;
+        }
+
+        /* Badges for Project Categories */
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            background-color: #edf2f7;
+            color: #4a5568;
+        }
+
+        /* Back Button Link Navigation */
+        .back-nav {
             text-align: center;
+            margin-top: 30px;
         }
 
-        tr:nth-child(even) {
-            background-color: #f2f2f2;
+        .back-btn {
+            text-decoration: none;
+            color: #3498db;
+            background: #e8f4fd;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-block;
         }
 
-        .title {
-            text-align: center;
-            padding: 20px;
-        }
-
-        .intro {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .section {
-            background: white;
-            padding: 15px;
-            margin-top: 20px;
-            border-radius: 8px;
+        .back-btn:hover {
+            background: #3498db;
+            color: white;
+            transform: translateY(-2px);
         }
     </style>
-
 </head>
 
 <body>
 
-    <div class="box">
+    <div class="container">
 
-        <div class="title">
+        <header class="page-header">
             <h1>My Projects</h1>
-        </div>
-
-        <div class="intro">
             <p>
-                Below are some of the projects I have worked on during my learning journey.
-                These projects include game development and web development work.
-                Each project helped me improve my programming skills and understanding of real-world development.
+                Below are some of the projects I have worked on during my learning journey. 
+                These projects include game development and web development work, helping me improve 
+                my programming skills and understanding of real-world architecture.
             </p>
-        </div>
+        </header>
 
-        <h2>Project Details</h2>
+        <section class="card">
+            <h2>Project Details</h2>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Project Name</th>
+                            <th>Category</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>2D Unity Game</b></td>
+                            <td><span class="badge">Game Dev</span></td>
+                            <td>A small 2D game built using Unity where I learned basic game mechanics, movement controls, and level design.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Portfolio Website</b></td>
+                            <td><span class="badge">Web Dev</span></td>
+                            <td>A personal portfolio website created using HTML and CSS to showcase my skills, education, and experience.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Simple Calculator</b></td>
+                            <td><span class="badge">Web Dev</span></td>
+                            <td>A basic calculator project using HTML, CSS, and JavaScript for performing simple arithmetic operations.</td>
+                        </tr>
+                        <tr>
+                            <td><b>Student Record System</b></td>
+                            <td><span class="badge">Programming</span></td>
+                            <td>A simple system to manage student records using basic programming concepts and data handling logic.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-        <table border="1">
-
-            <tr>
-                <th>Project Name</th>
-                <th>Category</th>
-                <th>Description</th>
-            </tr>
-
-            <tr>
-                <td>2D Unity Game</td>
-                <td>Game Development</td>
-                <td>
-                    A small 2D game built using Unity where I learned basic game mechanics,
-                    movement controls, and level design.
-                </td>
-            </tr>
-
-            <tr>
-                <td>Portfolio Website</td>
-                <td>Web Development</td>
-                <td>
-                    A personal portfolio website created using HTML and CSS to showcase my skills,
-                    education, and experience.
-                </td>
-            </tr>
-
-            <tr>
-                <td>Simple Calculator</td>
-                <td>Web Development</td>
-                <td>
-                    A basic calculator project using HTML, CSS, and JavaScript for performing
-                    simple arithmetic operations.
-                </td>
-            </tr>
-
-            <tr>
-                <td>Student Record System</td>
-                <td>Programming</td>
-                <td>
-                    A simple system to manage student records using basic programming concepts
-                    and data handling logic.
-                </td>
-            </tr>
-
-        </table>
-
-        <div class="section">
-
+        <section class="card">
             <h3>My Learning Experience</h3>
-
             <p>
-                These projects helped me understand how real applications are built.
-                I learned problem solving, logic building, and basic design structure.
+                These projects helped me understand how real applications are built. 
+                I learned problem solving, logic building, and basic design structure. 
                 I am continuously improving my skills to build more advanced projects in the future.
             </p>
+        </section>
 
+        <div class="back-nav">
+            <a href="index.html" class="back-btn">← Back to Home</a>
         </div>
-
-        <br>
-
-        <center>
-            <a href="index.html">Back to Home</a>
-        </center>
 
     </div>
 

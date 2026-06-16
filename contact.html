@@ -5,38 +5,102 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Simple Classical UI</title>
     <style>
+        /* Base page styling matching your portfolio theme */
         body {
-            font-family: Arial, sans-serif;
-            max-width: 500px;
-            margin: 0 auto;
-            padding: 20px;
+            background-color: #f4f7f6;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            max-width: 540px; /* Slightly widened to account for container padding */
+            margin: 40px auto;
+            padding: 0 20px;
         }
+
+        /* Framing the form beautifully inside a card */
+        h2 {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
         .form-group {
-            margin-bottom: 15px;
+            margin-bottom: 20px;
         }
+
         label {
             display: block;
-            margin-bottom: 5px;
+            margin-bottom: 8px;
             font-weight: bold;
+            color: #2c3e50;
         }
-        input[type="checkbox"],
-        input[type="radio"] {
-            margin-right: 10px;
-        }
-        select,
-        button {
-            padding: 8px;
+
+        /* Styled inputs and dropdown menus */
+        input[type="text"],
+        select {
             width: 100%;
+            padding: 10px 12px;
             box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            background-color: #fff;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
         }
-        button {
-            background-color: #4CAF50;
-            color: white;
-            border: none;
+
+        /* Highlight effects when clicking inside input/select fields */
+        input[type="text"]:focus,
+        select:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+            outline: none;
+        }
+
+        /* Inline alignment for Checkboxes and Radio buttons */
+        .form-group label:not(:first-child) {
+            font-weight: normal;
+            display: inline-flex;
+            align-items: center;
+            margin-right: 15px;
+            margin-top: 5px;
             cursor: pointer;
         }
+
+        input[type="checkbox"],
+        input[type="radio"] {
+            margin-right: 6px;
+            cursor: pointer;
+        }
+
+        /* Styled Submit Button */
+        button {
+            padding: 12px;
+            width: 100%;
+            box-sizing: border-box;
+            background-color: #27ae60; /* Professional green */
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
         button:hover {
-            background-color: #45a049;
+            background-color: #219653;
+        }
+
+        button:active {
+            transform: scale(0.98); /* Subtle click behavior */
         }
     </style>
 </head>
